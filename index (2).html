@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Sreenija Embroidery Works — శ్రీనిజ ఎంబ్రాయిడరీ వర్క్స్</title>
+  <style>
+    :root{--wine:#4b1431;--cream:#fffaf5;--line:#ead9cf;--ink:#291824}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:20px;background:var(--cream);color:var(--ink);font:16px/1.55 system-ui}
+    main{width:min(100%,560px);background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 12px 34px rgba(75,20,49,.08)}
+    h1{margin:0 0 6px;color:var(--wine);font-size:24px}
+    .te{margin:0 0 14px;color:#6e4b5d;font-weight:600}
+    p{margin:0 0 18px;color:#4f3c46}
+    .actions{display:flex;flex-wrap:wrap;gap:10px}
+    a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:11px;text-decoration:none;font-weight:700;border:1px solid var(--line)}
+    .primary{background:var(--wine);color:#fff;border-color:var(--wine)}
+    .secondary{background:var(--cream);color:var(--wine)}
+    .meta{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:#705c66}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sreenija Embroidery Works</h1>
+    <div class="te">శ్రీనిజ ఎంబ్రాయిడరీ వర్క్స్</div>
+    <p>Custom blouse embroidery, computer designs, maggam work, stitching &amp; raw materials in Boyanapalli, Rajampet.</p>
+    <div class="actions">
+      <a id="appLink" class="primary" href="https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec">Open Live Store &amp; Admin</a>
+      <a class="secondary" href="https://sites.google.com/view/sreenija-embroidery/home">Google Site</a>
+    </div>
+    <div class="meta">Bilingual EN / తెలుగు • Bag &amp; Order Status • PIN-Protected Admin</div>
+  </main>
+  <script>
+    const APPS_SCRIPT_EXEC_URL = 'https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec';
+    if (!APPS_SCRIPT_EXEC_URL.includes('REPLACE_WITH_DEPLOYMENT_ID')) {
+      document.getElementById('appLink').href = APPS_SCRIPT_EXEC_URL;
+    }
+  </script>
+</body>
+</html>
